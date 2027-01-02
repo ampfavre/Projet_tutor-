@@ -85,3 +85,21 @@ Docker pourrait être ajouté si nécessaire.
 
 
 En résumé: ce projet conserve l'idée de prédiction intelligente des stocks et ajoute une automatisation du réentraînement et de la mise à jour du modèle, sans multiplier les fonctionnalités techniques. Nous prévoyons d'utiliser un jeu de données public contenant un historique des ventes pour entraîner et évaluer notre modèle.
+
+## Installation initiale (Windows PowerShell)
+
+Prérequis : Python 3.11 ou plus récent et le lanceur Python `py`.
+
+Depuis la racine du projet :
+
+```powershell
+py -3.11 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+Copy-Item .env.example .env
+```
+
+Le fichier `.env` est réservé à la configuration locale et ne doit pas être ajouté à Git. Remplacez `SECRET_KEY` par une valeur locale avant d'utiliser l'application. `.env.example` ne contient aucun secret.
+
+Cette étape prépare l'environnement et les répertoires MVC. L'application et ses fonctionnalités ne sont pas encore implémentées ; aucun serveur ne peut être démarré à ce stade.
